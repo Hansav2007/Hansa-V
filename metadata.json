@@ -1,0 +1,5 @@
+{
+  "name": "Threat Intelligence Correlation Engine (TICE)",
+  "description": "An intelligent dashboard that aggregates, normalizes, and correlates threat intelligence data from multiple sources to rapidly assess the risk level of an IP address using Gemini.",
+  "requestFramePermissions": []
+}
